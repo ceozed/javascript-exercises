@@ -128,3 +128,5 @@ Snapshots:   0 total
 Time:        1.459 s, estimated 2 s
 Ran all test suites matching data_types_and_conditionals/0[1-5].
 ```
+
+**Duration:** Finished exercises 01-05 in about 50 minutes (Dec 13, 2026).

@@ -33,3 +33,98 @@ The first exercise, `helloWorld`, will walk you through the process in-depth.
 ## Debugging
 
 To debug functions, you can run the tests in the Visual Studio Code debugger terminal. You can open this by clicking the "Run and Debug" icon on the left or pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd>, then clicking JavaScript Debug Terminal. You will be able to set breakpoints as you would in the Chrome DevTools debugger. You can run `npm test exerciseName.spec.js` to then execute your code up until your breakpoint and step through your code as necessary. **NOTE**: To take advantage of the debugger, you **MUST** run the script in the debugger terminal, not the bash or zsh terminal.
+
+## My Progress: Data Types and Conditionals (01-05)
+```
+
+> javascript-exercises@1.0.0 test
+> jest data_types_and_conditionals/0[1-5] --testPathIgnorePatterns=solutions --verbose --colors=false
+
+PASS foundations/data_types_and_conditionals/05_joinStrings/solution/joinStrings-solution.spec.js
+  follow
+    ✓ firstName is Carlos (15 ms)
+    ✓ lastName is Stevenson (2 ms)
+    ✓ thisYear is 1965 (1 ms)
+    ✓ birthYear is 1947
+    ✓ greeting is properly output (1 ms)
+    ✓ fullName is Carlos Stevenson (4 ms)
+    ✓ age is 18 (1 ms)
+
+  console.log
+    Hello! My name is Carlos Stevenson and I am 18 years old.
+
+      at Object.log (foundations/data_types_and_conditionals/05_joinStrings/joinStrings-example.js:8:9)
+
+PASS foundations/data_types_and_conditionals/05_joinStrings/joinStrings-example.spec.js
+  joinStrings-example
+    ✓ birthYear is 1947 (1 ms)
+    ✓ thisYear is 1965 (1 ms)
+    ✓ firstName is Carlos
+    ✓ lastName is Stevenson
+    ✓ greeting is put together correctly (1 ms)
+
+PASS foundations/data_types_and_conditionals/03_numberChecker/solution/numberChecker-solution.spec.js
+  numberChecker
+    ✓ returns true when number is 1000 (2 ms)
+    ✓ returns true when number is 10 (1 ms)
+    ✓ returns false when number is 9
+    ✓ returns false when number is 6
+
+PASS foundations/data_types_and_conditionals/04_mathEquations/solution/mathEquations-solution.spec.js
+  math
+    ✓ a is 0 (2 ms)
+    ✓ b is 9
+    ✓ c is 66
+    ✓ d is 1
+    ✓ e is -8 (1 ms)
+    ✓ f is 68 (1 ms)
+
+PASS foundations/data_types_and_conditionals/01_helloWorld/solution/helloWorld-solution.spec.js
+  Hello World
+    ✓ says "Hello, World!" (2 ms)
+
+PASS foundations/data_types_and_conditionals/02_addNumbers/solution/addNumbers-solution.spec.js
+  addNumbers
+    ✓ adds the numbers together (1 ms)
+
+PASS foundations/data_types_and_conditionals/05_joinStrings/joinStrings.spec.js
+  step 2
+    ✓ firstName is Carlos (2 ms)
+    ✓ lastName is Stevenson (1 ms)
+    ✓ thisYear is 1965
+    ✓ birthYear is 1947
+    ✓ greeting is properly output (1 ms)
+  step 3
+    ✓ fullName is Carlos Stevenson (1 ms)
+    ✓ age is 18
+
+PASS foundations/data_types_and_conditionals/01_helloWorld/helloWorld.spec.js
+  Hello World
+    ✓ says "Hello, World!" (1 ms)
+
+PASS foundations/data_types_and_conditionals/04_mathEquations/mathEquations.spec.js
+  math
+    ✓ a is 0 (1 ms)
+    ✓ b is 9 (1 ms)
+    ✓ c is 66
+    ✓ d is 1
+    ✓ e is -8 (1 ms)
+    ✓ f is 68
+
+PASS foundations/data_types_and_conditionals/02_addNumbers/addNumbers.spec.js
+  addNumbers
+    ✓ adds the numbers together
+
+PASS foundations/data_types_and_conditionals/03_numberChecker/numberChecker.spec.js
+  numberChecker
+    ✓ returns true when number is 1000 (2 ms)
+    ○ skipped returns true when number is 10
+    ○ skipped returns false when number is 9
+    ○ skipped returns false when number is 6
+
+Test Suites: 11 passed, 11 total
+Tests:       3 skipped, 40 passed, 43 total
+Snapshots:   0 total
+Time:        1.459 s, estimated 2 s
+Ran all test suites matching data_types_and_conditionals/0[1-5].
+```
